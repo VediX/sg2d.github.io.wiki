@@ -1,0 +1,19 @@
+### Описание API (в разработке...)
+
+* [SG2D](#TODO)
+* [SG2D.Application](#TODO) - Приложение SG2D
+* [SG2D.Clusters](#TODO) - Кластеры
+* [SG2D.Cluster](#TODO) - Кластер
+* [SG2D.Camera](#TODO) - Камера
+* [SG2D.Mouse](#TODO) - Мышь/тач
+* [SG2D.Tile](#TODO) - Тайл. Может содержать несколько спрайтов
+* [SG2D.Sprite](#TODO) - Одиночный спрайт
+* [SG2D.Effects](#TODO) - Графические эффекты, в т.ч. шейдеры
+* [SG2D.Fonts](#TODO) - Графические шрифты
+* [SG2D.Bounds](#TODO) - Границы
+* [SG2D.Math](#TODO) - Математические функции
+* [SG2D.Utils](#TODO) - Графические утилиты
+* [SG2D.Consts](#TODO) - Константы
+* [SG2D.Plugins](#TODO) - Загрузчик плагинов
+* [SG2D.PluginBase](#TODO) - Базовый класс для плагинов
+* [SG2D.Debugging](#TODO) - Визуальная отладка графики
