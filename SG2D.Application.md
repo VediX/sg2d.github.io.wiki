@@ -1,22 +1,23 @@
 ## constructor(config)
 
-Создаёт экземпляр сцены
+Создаёт экземпляр сцены.
 
-	 * @param {object} config
-	 * @param {undefined|string}	[config.canvasId=void 0] По умолчанию ищется первый CANVAS
-	 * @param {number}			[config.cellsizepix=32]
-	 * @param {object}			[config.camera=void 0] - Config or instanceof SG2DCamera
-	 * @param {boolean}			[config.camera.rotation=true]
-	 * @param {number}				[config.camera.rotate=0]
-	 * @param {object}				[config.camera.position={x: 0, y: 0}]
-	 * @param {number}				[config.camera.scale_min=1]
-	 * @param {number}				[config.camera.scale_max=16]
-	 * @param {flag}				[config.camera.movement_by_pointer=0]
-	 * @param {number}				[config.camera.rotate_adjustment=0
-	 * @param {object}			[config.clusters=void 0] - Config or instanceof SG2DClusters
-	 * @param {number}				[config.clusters.areasize=128]
-	 * @param {object}			[config.pointer=void 0] - Config or instanceof SG2DPointer
-	 * @param {function}		[config.iterate=void 0]
+Параметры:
+
+config.canvasId=void 0 По умолчанию ищется первый CANVAS
+config.cellsizepix=32
+config.camera=void 0 - конфиг камеры или отдельно созданный экземпляр SG2D.Camera
+config.camera.rotation=true
+* @param {number}				[config.camera.rotate=0]
+* @param {object}				[config.camera.position={x: 0, y: 0}]
+* @param {number}				[config.camera.scale_min=1]
+* @param {number}				[config.camera.scale_max=16]
+* @param {flag}				[config.camera.movement_by_pointer=0]
+* @param {number}				[config.camera.rotate_adjustment=0
+* @param {object}			[config.clusters=void 0] - Config or instanceof SG2DClusters
+* @param {number}				[config.clusters.areasize=128]
+* @param {object}			[config.pointer=void 0] - Config or instanceof SG2DPointer
+* @param {function}		[config.iterate=void 0]
 	 * @param {function}		[config.resize=void 0]
 	 * @param {object}			[config.layers={main: {}}]
 	 * @param {object}			[config.pixi] - Config for PIXI.Application constructor
